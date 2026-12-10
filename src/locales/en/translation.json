@@ -88,8 +88,14 @@
         "title": "BREAKOUT ODYSSEY demo is out now!",
         "category": "Game Development",
 "content": "After a couple of months developing this video game, which I called Breakout Odyssey, I finally have the demo ready. It features 2 different worlds: one set in dark, gloomy tombs and another in a cyberpunk future. The demo is free on https://itch.io/. You can download it and check out the page here: https://moreteck-technologies.itch.io/breakout-odyssey"      }
-    }
-  },
+    ,
+  "i": {
+    "title": "Finansas",
+    "category": "Development and an API",
+    "content": "After several months without updating my personal portfolio —the one you're viewing right now— I renewed it with a small web app called Finansas. It's free to use and uses the CoinGecko API (specifically, the free version). It doesn't include any kind of tracking or advertising: I created it for myself, but it's already available online for everyone. In addition to this app, during these months I've also developed some simple games and other projects. Although I haven't updated my page yet, I'm more active on LinkedIn. Let's keep in touch and happy coding!"
+  }
+  }
+} ,
 
   "contact": {
     "tag": "> CONTACT.exe",
@@ -135,7 +141,14 @@
       "title": "Osaka Tourism",
       "description": "CS50 project focused on tourism and exploration of Osaka.",
       "category": "CS50 Project"
-    }
+    } 
+, "inver": {
+  "title": "finance",
+  "description": "Cryptocurrency and precious metals finance project using an API to display real-time data",
+  "category": "personal"
+}
+
+
   },
 
   "games": {
@@ -178,4 +191,4 @@
       "content": "Game development has become another way for me to explore programming. PongPro, Saltador, Banana Time and Brinck Odisea are part of that journey."
     }
   }
-}
+} 

@@ -88,9 +88,13 @@
         "title": " Esta listo el demo de BREAKOUT ODYSSEY",
         "category": "Desarrollo de Videojuegos",
 "content": "Después de un par de meses desarrollando este videojuego, al que llamé Breakout Odyssey, ya tengo listo el demo, que cuenta con 2 mundos diferentes: uno en unas tenebrosas tumbas y otro en un futuro cyberpunk. El demo es gratis en https://itch.io/. Pueden descargarlo y ver la página aquí: https://moreteck-technologies.itch.io/breakout-odyssey"      }
-
-
-    }
+       , 
+        "i" : {
+    "title": "Finansas",
+    "category": "Desarrollo y una API",
+    "content": "Después de varios meses sin actualizar mi portafolio personal —el que están viendo ahora—, lo renové con una pequeña aplicación web llamada Finansas. Es de uso gratuito y utiliza la API de CoinGecko (concretamente, su versión gratuita). No incluye ningún tipo de rastreo ni publicidad: la creé para mí, pero ya está disponible online para todos. Además de esta aplicación, durante estos meses también he desarrollado algunos juegos sencillos y otros proyectos. Aunque todavía no he actualizado mi página, estoy más activo en LinkedIn. ¡Seguimos en contacto y feliz código!"
+  }
+      }
   },
 
   "contact": {
@@ -137,7 +141,13 @@
       "title": "Osaka Tourism",
       "description": "Proyecto desarrollado para CS50 enfocado en el turismo y la exploración de Osaka.",
       "category": "Proyecto CS50"
+    } ,
+    "inver": {
+      "title": "finansas",
+      "description": "proyecto de finansas en criptomonedas y metales preciosos utilisando una API para que se vea a tiempo real ",
+      "category": "personal"
     }
+
   },
 
   "games": {

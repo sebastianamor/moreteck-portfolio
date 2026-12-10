@@ -1,3 +1,4 @@
+
 const journal = [
   {
     id: 1,
@@ -7,7 +8,6 @@ const journal = [
     contentKey: "journal.entries.beginning.content",
     tags: ["MORETECK", "Development", "Portfolio"]
   },
-
   {
     id: 2,
     date: "2026-08-08",
@@ -16,7 +16,6 @@ const journal = [
     contentKey: "journal.entries.react.content",
     tags: ["React", "Vite", "JavaScript"]
   },
-
   {
     id: 3,
     date: "2026-08-08",
@@ -24,15 +23,23 @@ const journal = [
     categoryKey: "journal.entries.games.category",
     contentKey: "journal.entries.games.content",
     tags: ["Love2D", "Scratch", "Games"]
-  }, 
+  },
   {
-  id: 4,
+    id: 4,
     date: "2026-09-10",
     titleKey: "journal.entries.B.title",
     categoryKey: "journal.entries.B.category",
     contentKey: "journal.entries.B.content",
     tags: ["Love2D", "Scratch", "Games"]
-     }
+  },
+  {
+    id: 5,
+    date: "2026-12-10",
+    titleKey: "journal.entries.i.title",
+    categoryKey: "journal.entries.i.category",
+    contentKey: "journal.entries.i.content",
+    tags: ["API", "HTML", "CSS"]
+  }
 ];
 
 export default journal;

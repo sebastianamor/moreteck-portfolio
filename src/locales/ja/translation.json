@@ -91,7 +91,12 @@
         "title": "『BREAKOUT ODYSSEY』のデモが公開されました！",
         "category": "Game Development",
     "content": "このビデオゲームを数か月かけて開発し、『Breakout Odyssey』と名付けました。ようやくデモが完成しました。デモには2つの異なるワールドがあります。1つは薄暗い墓場、もう1つはサイバーパンクな未来です。デモは https://itch.io/ で無料で公開しています。こちらからダウンロードして、ページもご覧いただけます：https://moreteck-technologies.itch.io/breakout-odyssey"
-    }
+    } ,
+    "i": {
+    "title": "Finansas",
+    "category": "開発とAPI",
+    "content": "数か月ぶりに個人ポートフォリオ（今ご覧いただいているもの）を更新しました。今回はFinansasという小さなウェブアプリでリニューアルしています。無料で利用でき、CoinGeckoのAPI（無料版）を使用しています。トラッキングや広告は一切ありません。自分のために作りましたが、すでにオンラインで誰でも使えるようになっています。このアプリに加えて、この数か月の間に簡単なゲームやその他のプロジェクトもいくつか開発しました。まだページは更新していませんが、LinkedInでより活発に活動しています。今後もよろしくお願いします。ハッピーコーディング！"
+  }
      }
   },
 
@@ -136,7 +141,12 @@
       "title": "Osaka Tourism",
       "description": "大阪の観光と探索をテーマにCS50のプロジェクトとして開発したWebアプリケーション。",
       "category": "CS50 Project"
-    }
+    } ,
+     "inver": {
+  "title": "金融",
+  "description": "APIを使用してリアルタイムで表示する、暗号通貨と貴金属の金融プロジェクト",
+  "category": "個人"
+}
   },
 
   "games": {

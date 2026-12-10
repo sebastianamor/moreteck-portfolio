@@ -34,6 +34,19 @@ const projects = [
     github:
       "https://sebastianamor.github.io/osaka-turim-react/",
     comingSoon: false
+  },
+
+   {
+    id: 4,
+    titleKey: "projects.inver.title",
+    descriptionKey: "projects.inver.description",
+    technologies: [ "API" ,"Flask", "HTML", "CSS"],
+    categoryKey: "projects.inver.category",
+    statusKey: "projects.status.completed",
+    link: "#",
+    github:
+      "https://sebastianamor.github.io/cripto-live-/",
+    comingSoon: false
   }
 ];
 
